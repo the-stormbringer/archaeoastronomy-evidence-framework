@@ -17,4 +17,4 @@ Follow [acceptance criteria](docs/ACCEPTANCE_CRITERIA.md). New structured resear
 
 ## Fresh sessions and PR delivery
 
-The [agent workflow](docs/AGENT_WORKFLOW.md) defines pickup, task ownership, durable handoff, interruptions and serial PR review. Use a task branch and the [session template](docs/templates/SESSION_RECORD.md); submit one bounded packet using the PR template. The owner and coordinator review each PR together in the originating project session, one PR at a time. Workers never merge or certify their own scientific acceptance. See that workflow for revision-specific approvals, checks and post-merge verification.
+The [agent workflow](docs/AGENT_WORKFLOW.md) defines pickup, task ownership, durable handoff and interruptions. Use a task branch and the [session template](docs/templates/SESSION_RECORD.md); submit one bounded packet using the PR template. Contributors must not merge without authorization or certify their own scientific acceptance. Include evidence, checks, limitations and the exact continuation point.

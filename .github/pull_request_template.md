@@ -28,6 +28,4 @@
 - [ ] One bounded packet; durable session handoff included.
 - [ ] No restricted source files, credentials or raw agent transcripts included.
 - [ ] Required checks recorded; failed/inconclusive results preserved.
-- [ ] Awaiting serial review by the owner and coordinator in the originating session.
-
-Coordinator records reviewed head SHA, findings and disposition in the PR discussion. Owner approval must refer to that revision. New changes require renewed affected review. Workers must not merge or self-approve scientific acceptance.
+- [ ] Proposed scientific state changes are clearly identified and supported; acceptance is not inferred from implementation.

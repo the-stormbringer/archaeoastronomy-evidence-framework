@@ -5,7 +5,7 @@ This is a handoff record, not an acceptance receipt. Delete unused alternatives.
 
 ## Assignment and pickup
 
-- Date, acting agent and coordinating session:
+- Date and contributor:
 - Task ID and linked package/protocol:
 - Branch, base commit and remote freshness check:
 - Existing PR/handoff checked; overlap or dirty-tree disposition:
@@ -40,6 +40,4 @@ This is a handoff record, not an acceptance receipt. Delete unused alternatives.
 - Commit and draft PR (record after commit; do not invent a self-referential commit hash):
 - Exact next action, inputs and expected outcome:
 - On interruption: last completed operation, partial outputs, owned live processes and stop/resume status:
-- Coordinator review disposition and reviewed head SHA:
-- Owner approval reference for that revision:
-- Merge/disposition reference (may be recorded by the coordinator in the PR rather than modifying this historical record):
+- PR disposition/reference, when available:

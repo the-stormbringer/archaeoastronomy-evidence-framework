@@ -1,6 +1,6 @@
 # Archaeoastronomy Evidence Framework
 
-For bounded fresh-agent sessions, start with the [pickup, handoff and serial PR workflow](docs/AGENT_WORKFLOW.md). PRs are reviewed one at a time by the owner and coordinating agent in the originating session.
+For bounded fresh-agent sessions, start with the [pickup, handoff and PR workflow](docs/AGENT_WORKFLOW.md).
 
 A framework under development for source-critical, reproducible archaeoastronomical research. **Nabta Playa is the first development case**: what the numerical record supports, what depends on archaeological identification, and what remains unresolved. Generality requires an independent follow-up case.
 
