@@ -1,0 +1,24 @@
+{
+  "purpose": "Explicit public code export; not permission to disclose private contents.",
+  "files": [
+    ".gitattributes",
+    ".githooks/pre-commit",
+    ".github/pull_request_template.md",
+    ".github/workflows/checks.yml",
+    ".gitignore",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "Makefile",
+    "README.md",
+    "RIGHTS.md",
+    "docs/PUBLIC_PRIVATE_BOUNDARY.md",
+    "docs/TECHNICAL_BACKLOG.md",
+    "docs/templates/TASK_HANDOFF.md",
+    "framework/__init__.py",
+    "framework/comparison.py",
+    "public-files.json",
+    "scripts/check_public_boundary.py",
+    "tests/test_comparison.py",
+    "tests/test_public_boundary.py"
+  ]
+}
