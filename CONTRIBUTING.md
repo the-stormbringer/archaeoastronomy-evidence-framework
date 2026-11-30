@@ -14,3 +14,7 @@ The main agent owns scientific planning, method choice, interpretation and accep
 Changes to reference data, authorship, licences, publication, external correspondence and submission require their own substantive justification or user decision as applicable. No remote or publication destination is inferred from a local repository request.
 
 Follow [acceptance criteria](docs/ACCEPTANCE_CRITERIA.md). New structured research records belong in docs/records; completed work needs a hash-bound acceptance receipt and closed required dependencies. The validator checks structure and file integrity; the named reviewer must still judge evidence relevance and scientific adequacy.
+
+## Fresh sessions and PR delivery
+
+The [agent workflow](docs/AGENT_WORKFLOW.md) defines pickup, task ownership, durable handoff, interruptions and serial PR review. Use a task branch and the [session template](docs/templates/SESSION_RECORD.md); submit one bounded packet using the PR template. The owner and coordinator review each PR together in the originating project session, one PR at a time. Workers never merge or certify their own scientific acceptance. See that workflow for revision-specific approvals, checks and post-merge verification.

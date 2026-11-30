@@ -1,5 +1,7 @@
 # Archaeoastronomy Evidence Framework
 
+For bounded fresh-agent sessions, start with the [pickup, handoff and serial PR workflow](docs/AGENT_WORKFLOW.md). PRs are reviewed one at a time by the owner and coordinating agent in the originating session.
+
 A framework under development for source-critical, reproducible archaeoastronomical research. **Nabta Playa is the first development case**: what the numerical record supports, what depends on archaeological identification, and what remains unresolved. Generality requires an independent follow-up case.
 
 Start with the [framework design](framework/README.md), [Nabta case index](cases/nabta/README.md), [repository architecture](docs/ARCHITECTURE.md), [phased roadmap](docs/ROADMAP.md), [full completion plan](docs/COMPLETION_PLAN.md) and [cited literature evidence](docs/sources/LITERATURE_EVIDENCE.md).

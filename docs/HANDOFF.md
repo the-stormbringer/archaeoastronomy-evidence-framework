@@ -1,5 +1,7 @@
 # Continuation handoff — 24 November 2026
 
+For bounded fresh-agent sessions, start with the [pickup, handoff and serial PR workflow](AGENT_WORKFLOW.md). PRs are reviewed one at a time by the owner and coordinating agent in the originating session.
+
 This is the public working repository for the owner's Nabta project. It contains the curated numerical inputs, fixed outputs, scientific code, evidence notes, provisional manuscript, plans and acceptance rules. It is sufficient to continue software work and conditional analysis. It is **not self-contained for fresh primary-source verification**: third-party publications and original field records are not in the clone. Do not claim otherwise.
 
 ## Start and authority
